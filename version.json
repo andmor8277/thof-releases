@@ -1,11 +1,11 @@
 {
-  "version": "7.16.0",
-  "tagName": "v7.16.0",
-  "versionCode": 588,
-  "releaseName": "The Home of Football v7.16.0",
-  "releaseNotes": "- Release v7.16.0 - Allenamenti: copia l'allenamento completo di un altro giorno. Tornei: l'amministratore col tendino su una categoria vede quella categoria\n- AGENTS.md: copia allenamenti, guardiano degli identificatori, engine dei negative\n- Tornei: l'admin col tendino su una categoria vede quella categoria\n- Allenamenti: copia l'allenamento completo di un altro giorno",
-  "publishedAt": "2026-11-30T13:21:44Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.16.0/THOF.apk",
+  "version": "7.17.0",
+  "tagName": "v7.17.0",
+  "versionCode": 592,
+  "releaseName": "The Home of Football v7.17.0",
+  "releaseNotes": "- Release v7.17.0 - PDF allenamenti: gli elementi escono alla scala della lavagna che il mister ha sullo schermo, non di una lavagna da 800 px\n- Allenamenti: il PDF scala gli elementi alla lavagna vera, non a 800 px\n- AGENTS.md: la misura del negative va scritta com'e' adesso\n- Lista Bloccata: gli arnesi escono da /tmp e entrano nel repo, con la PII fuori",
+  "publishedAt": "2026-11-30T14:29:42Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.17.0/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
