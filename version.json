@@ -1,11 +1,11 @@
 {
-  "version": "7.18.0",
-  "tagName": "v7.18.0",
-  "versionCode": 596,
-  "releaseName": "The Home of Football v7.18.0",
-  "releaseNotes": "- Release v7.18.0 - Data uscita giocatore: togliere un ragazzo dalle liste senza perdere il suo storico\n- test_pii_prod.sh: la data dell'infortunio la calcola Postgres (33 -> 34)\n- persone.data_uscita: togliere un ragazzo dalle liste senza perdere lo storico\n- AGENTS.md: il PDF della lavagna rilasciato, e il sans-serif che resta non e' un difetto",
-  "publishedAt": "2026-12-02T17:50:17Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.18.0/THOF.apk",
+  "version": "7.19.0",
+  "tagName": "v7.19.0",
+  "versionCode": 601,
+  "releaseName": "The Home of Football v7.19.0",
+  "releaseNotes": "- Release v7.19.0 - Lavagna: penna a mano libera e testo scritto direttamente sul campo; SchedaGiocatore leggibile sul telefono e modifiche non salvate che non si perdono\n- Lavagna: lo strumento Testo scrive direttamente sul campo, non in un dialog\n- AGENTS.md: la penna libera, lo strumento Testo, e i due accessor Konva inventati che mi hanno fatto sparire un tratto\n- Lavagna: penna a mano libera e testo degli elementi modificabile\n- SchedaGiocatore: campi leggibili sul telefono + modifiche non salvate",
+  "publishedAt": "2026-12-03T09:36:04Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.19.0/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
