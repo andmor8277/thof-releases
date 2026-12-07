@@ -1,11 +1,11 @@
 {
-  "version": "7.21.0",
-  "tagName": "v7.21.0",
-  "versionCode": 609,
-  "releaseName": "The Home of Football v7.21.0",
-  "releaseNotes": "- Release v7.21.0 - Schede Valutative: colonna Giocatore fissa durante lo scroll, filtro per gruppi, export PDF e JPEG\n- Schede Valutative: colonna Giocatore fissa durante lo scroll, filtro per gruppi, export PDF e JPEG\n- AGENTS.md: topologia del proxy front (NPM su .110, TLS, routing per Host) e triage di 'dev non funziona' con log vuoti\n- AGENTS.md: rilasciato v7.20.0 / versionCode 605 su PROD e sui telefoni (verifica 22/0/0 saltati, suite PROD 134/0, aapt sul nativo)",
-  "publishedAt": "2026-12-07T08:07:22Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.21.0/THOF.apk",
+  "version": "7.22.0",
+  "tagName": "v7.22.0",
+  "versionCode": 613,
+  "releaseName": "The Home of Football v7.22.0",
+  "releaseNotes": "- Fix: la modale del torneo interno si apriva in fondo alla pagina, invisibile",
+  "publishedAt": "2026-12-07T09:53:30Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.22.0/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
