@@ -1,11 +1,11 @@
 {
-  "version": "7.20.0",
-  "tagName": "v7.20.0",
-  "versionCode": 605,
-  "releaseName": "The Home of Football v7.20.0",
-  "releaseNotes": "- Release v7.20.0 - Lavagna: gli elementi che la lavagna non sa dipingere si conservano e vengono dichiarati con un avviso sulla card; tolte dall'APK le due lavagne morte\n- lavagna: conserva gli elementi non dipingibili e li dichiara sulla card\n- AGENTS.md: tastiera provata sul telefono con la 7.19.0, @capacitor/keyboard non serve\n- AGENTS.md: il rilascio v7.19.0 su PROD e sui telefoni, e la nota che release.sh non ha la patch",
-  "publishedAt": "2026-12-03T12:07:12Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.20.0/THOF.apk",
+  "version": "7.21.0",
+  "tagName": "v7.21.0",
+  "versionCode": 609,
+  "releaseName": "The Home of Football v7.21.0",
+  "releaseNotes": "- Release v7.21.0 - Schede Valutative: colonna Giocatore fissa durante lo scroll, filtro per gruppi, export PDF e JPEG\n- Schede Valutative: colonna Giocatore fissa durante lo scroll, filtro per gruppi, export PDF e JPEG\n- AGENTS.md: topologia del proxy front (NPM su .110, TLS, routing per Host) e triage di 'dev non funziona' con log vuoti\n- AGENTS.md: rilasciato v7.20.0 / versionCode 605 su PROD e sui telefoni (verifica 22/0/0 saltati, suite PROD 134/0, aapt sul nativo)",
+  "publishedAt": "2026-12-07T08:07:22Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.21.0/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
