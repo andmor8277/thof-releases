@@ -1,11 +1,11 @@
 {
-  "version": "7.22.0",
-  "tagName": "v7.22.0",
-  "versionCode": 613,
-  "releaseName": "The Home of Football v7.22.0",
-  "releaseNotes": "- Fix: la modale del torneo interno si apriva in fondo alla pagina, invisibile",
-  "publishedAt": "2026-12-07T09:53:30Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.22.0/THOF.apk",
+  "version": "7.23.0",
+  "tagName": "v7.23.0",
+  "versionCode": 625,
+  "releaseName": "The Home of Football v7.23.0",
+  "releaseNotes": "- Release v7.23.0 - Torneo interno: pagina dedicata con le squadre estratte, risultati e classifica; si rientra dai chip del Registro e si elimina dalla pagina\n- Tornei interni: il rientro da qualunque categoria e il tasto elimina\n- Tornei interni (fase C): la pagina dedicata /torneo-interno/:id\n- Tornei interni (fase B): la pagina scrive — squadre, risultati, classifica\n- Tornei interni (fase A): le squadre estratte diventano leggibili, l'interno esce dalla pagina Tornei\n- Tornei: le regole del calendario interno in modulo puro (punto #5 del piano)\n- Tornei: le tre modali inline estratte in componenti (punto #4 del piano)\n- Piano: handoff operativo per il punto #4 (modali di Tornei.vue)\n- Convocazioni: le regole di avviso presenze in modulo puro, con test\n- Spogliatoi: la regola dei 90 minuti e le date canoniche in modulo puro, con test\n- Base .modal-overlay in global.css: la classe di bug della modale invisibile e' morta\n- Piano di estrazioni prioritarie: confini prima che dimensioni\n- Fix: la modale del torneo interno si apriva in fondo alla pagina, invisibile",
+  "publishedAt": "2026-12-09T10:43:21Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.23.0/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
