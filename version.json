@@ -1,11 +1,11 @@
 {
-  "version": "7.25.0",
-  "tagName": "v7.25.0",
-  "versionCode": 629,
-  "releaseName": "The Home of Football v7.25.0",
-  "releaseNotes": "- Release v7.25.0 - Mobile: PWA installabile dal browser (manifest, icone PNG per Android e iOS) e input sempre a 16px sul touch — niente zoom di iOS al focus, ora anche su tablet\n- Giro B - Mobile: PWA installabile e input sempre leggibili al touch",
-  "publishedAt": "2026-12-09T13:59:42Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.25.0/THOF.apk",
+  "version": "7.26.0",
+  "tagName": "v7.26.0",
+  "versionCode": 631,
+  "releaseName": "The Home of Football v7.26.0",
+  "releaseNotes": "- Release v7.26.0 - Sicurezza: la sessione del browser vive in un cookie httpOnly (thof_session) — il JWT non è più in localStorage dove qualunque script iniettato lo leggerebbe; nuovo POST /auth/logout che chiude davvero la sessione (prima il JWT restava valido 30 giorni); APK invariato con Bearer\n- Sessione browser su cookie httpOnly (thof_session): il JWT esce da localStorage",
+  "publishedAt": "2026-12-09T14:57:17Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.26.0/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
