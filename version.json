@@ -1,11 +1,11 @@
 {
-  "version": "7.24.0",
-  "tagName": "v7.24.0",
-  "versionCode": 627,
-  "releaseName": "The Home of Football v7.24.0",
-  "releaseNotes": "- Release v7.24.0 - Giro A - UX browser classico: login con Google primario e credenziali richiudibili (chiuse di default, le apre chi ne ha bisogno), toast e conferme condivise al posto degli alert/confirm nativi, titolo della pagina per rotta\n- Giro A - UX browser classico: login ripensato, toast e conferme condivise, titoli per rotta",
-  "publishedAt": "2026-12-09T13:24:54Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.24.0/THOF.apk",
+  "version": "7.25.0",
+  "tagName": "v7.25.0",
+  "versionCode": 629,
+  "releaseName": "The Home of Football v7.25.0",
+  "releaseNotes": "- Release v7.25.0 - Mobile: PWA installabile dal browser (manifest, icone PNG per Android e iOS) e input sempre a 16px sul touch — niente zoom di iOS al focus, ora anche su tablet\n- Giro B - Mobile: PWA installabile e input sempre leggibili al touch",
+  "publishedAt": "2026-12-09T13:59:42Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.25.0/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
