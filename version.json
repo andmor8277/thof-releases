@@ -1,11 +1,11 @@
 {
-  "version": "7.26.0",
-  "tagName": "v7.26.0",
-  "versionCode": 631,
-  "releaseName": "The Home of Football v7.26.0",
-  "releaseNotes": "- Release v7.26.0 - Sicurezza: la sessione del browser vive in un cookie httpOnly (thof_session) — il JWT non è più in localStorage dove qualunque script iniettato lo leggerebbe; nuovo POST /auth/logout che chiude davvero la sessione (prima il JWT restava valido 30 giorni); APK invariato con Bearer\n- Sessione browser su cookie httpOnly (thof_session): il JWT esce da localStorage",
-  "publishedAt": "2026-12-09T14:57:17Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.26.0/THOF.apk",
+  "version": "7.26.2",
+  "tagName": "v7.26.2",
+  "versionCode": 640,
+  "releaseName": "The Home of Football v7.26.2",
+  "releaseNotes": "- Release v7.26.2 - Sicurezza: hardening completo da audit (isolamento multi-tenant, RBAC, revoca JWT server-side, cifratura AES-256-GCM, PyJWT+bcrypt, CORS PROD, porta 8000 loopback, postMessage origin)\n- Sicurezza: migrazione da python-jose/passlib a PyJWT + bcrypt 4.3.0\n- Sicurezza: Pacchetto 2 (revoca JWT token_version/is_active, AES-256-GCM, CORS PROD, form pubblico, postMessage)\n- Sicurezza: vincola porta backend 8000 a loopback 127.0.0.1\n- Sicurezza: fix audit Pacchetto 1 (isolamento multi-tenant, RBAC, nginx real-ip, Docker ignore)",
+  "publishedAt": "2026-12-10T16:02:33Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.26.2/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
