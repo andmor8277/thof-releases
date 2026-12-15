@@ -1,11 +1,11 @@
 {
-  "version": "7.27.0",
-  "tagName": "v7.27.0",
-  "versionCode": 645,
-  "releaseName": "The Home of Football v7.27.0",
-  "releaseNotes": "- Release v7.27.0 - Weekend: le gare di torneo nelle date del weekend entrano in programmazione (endpoint /weekend/{id}/gare-torneo, sezione UI in sola lettura, PDF calendario completo)\n- test_pii_accessi: retry una sola volta su 429 (in suite corre dopo il burst di login di test_penetrazione; un 401 vero resta un fallimento)\n- CHANGELOG: voce per le gare di torneo nella programmazione del weekend\n- test_weekend_gare_torneo: fix societa' 2 (subquery scalar, non id utenti) e ordine per data con gare reali nel range\n- Weekend: le gare di torneo nelle date del weekend entrano in programmazione",
-  "publishedAt": "2026-12-15T13:14:09Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.0/THOF.apk",
+  "version": "7.27.1",
+  "tagName": "v7.27.1",
+  "versionCode": 648,
+  "releaseName": "The Home of Football v7.27.1",
+  "releaseNotes": "- Release v7.27.1 - Convocazioni: il mister convoca le gare di torneo del weekend dalla pagina Convocazioni (chip viola, stesso modal della pagina Tornei, fogli separati per gara)\n- CHANGELOG: voce per le convocazioni delle gare di torneo dalla pagina Convocazioni\n- Convocazioni: il mister convoca le gare di torneo del weekend dalla pagina Convocazioni",
+  "publishedAt": "2026-12-15T13:55:39Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.1/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
