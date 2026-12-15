@@ -1,11 +1,11 @@
 {
-  "version": "7.27.1",
-  "tagName": "v7.27.1",
-  "versionCode": 648,
-  "releaseName": "The Home of Football v7.27.1",
-  "releaseNotes": "- Release v7.27.1 - Convocazioni: il mister convoca le gare di torneo del weekend dalla pagina Convocazioni (chip viola, stesso modal della pagina Tornei, fogli separati per gara)\n- CHANGELOG: voce per le convocazioni delle gare di torneo dalla pagina Convocazioni\n- Convocazioni: il mister convoca le gare di torneo del weekend dalla pagina Convocazioni",
-  "publishedAt": "2026-12-15T13:55:39Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.1/THOF.apk",
+  "version": "7.27.2",
+  "tagName": "v7.27.2",
+  "versionCode": 652,
+  "releaseName": "The Home of Football v7.27.2",
+  "releaseNotes": "- Release v7.27.2 - Convocazioni: le gare di torneo stanno DENTRO il foglio del weekend (riga con tornei_gara_id su convocazione_gare, guardia anti-doppio-foglio, cascade sul figlio)\n- test_penetrazione: retry una sola volta su 429 nel login e nel loop C1 (la finestra 10/min si chiude a meta' batteria; un 401 vero e un 500 restano tali)\n- CHANGELOG: voce definitiva per le gare di torneo dentro il foglio del weekend (l'approccio a chip e' stato scartato dal titolare)\n- Convocazioni: le gare di torneo stanno DENTRO il foglio del weekend",
+  "publishedAt": "2026-12-15T14:48:42Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.2/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
