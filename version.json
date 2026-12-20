@@ -1,11 +1,11 @@
 {
-  "version": "7.27.2",
-  "tagName": "v7.27.2",
-  "versionCode": 652,
-  "releaseName": "The Home of Football v7.27.2",
-  "releaseNotes": "- Release v7.27.2 - Convocazioni: le gare di torneo stanno DENTRO il foglio del weekend (riga con tornei_gara_id su convocazione_gare, guardia anti-doppio-foglio, cascade sul figlio)\n- test_penetrazione: retry una sola volta su 429 nel login e nel loop C1 (la finestra 10/min si chiude a meta' batteria; un 401 vero e un 500 restano tali)\n- CHANGELOG: voce definitiva per le gare di torneo dentro il foglio del weekend (l'approccio a chip e' stato scartato dal titolare)\n- Convocazioni: le gare di torneo stanno DENTRO il foglio del weekend",
-  "publishedAt": "2026-12-15T14:48:42Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.2/THOF.apk",
+  "version": "7.27.3",
+  "tagName": "v7.27.3",
+  "versionCode": 655,
+  "releaseName": "The Home of Football v7.27.3",
+  "releaseNotes": "- Release v7.27.3 - Convocazioni tornei: la lista bloccata comanda su chi si convoca (modal e foglio weekend, backend compreso); il modal si apre in sola lettura sulle gare gia' nel foglio del weekend e il pulsante Convoca si spegne con il motivo\n- Convocazioni tornei: la lista bloccata comanda su chi si convoca, e la trappola del \"non mi salva\" smontata\n- AGENTS.md: MAI chiedere al titolare di installare l'APK dopo la pubblicazione (i telefoni si aggiornano da soli via appUpdate.js; ri-correzione del 17/12/2026)",
+  "publishedAt": "2026-12-20T08:12:18Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.3/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
