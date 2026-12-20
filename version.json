@@ -1,11 +1,11 @@
 {
-  "version": "7.27.3",
-  "tagName": "v7.27.3",
-  "versionCode": 655,
-  "releaseName": "The Home of Football v7.27.3",
-  "releaseNotes": "- Release v7.27.3 - Convocazioni tornei: la lista bloccata comanda su chi si convoca (modal e foglio weekend, backend compreso); il modal si apre in sola lettura sulle gare gia' nel foglio del weekend e il pulsante Convoca si spegne con il motivo\n- Convocazioni tornei: la lista bloccata comanda su chi si convoca, e la trappola del \"non mi salva\" smontata\n- AGENTS.md: MAI chiedere al titolare di installare l'APK dopo la pubblicazione (i telefoni si aggiornano da soli via appUpdate.js; ri-correzione del 17/12/2026)",
-  "publishedAt": "2026-12-20T08:12:18Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.3/THOF.apk",
+  "version": "7.27.4",
+  "tagName": "v7.27.4",
+  "versionCode": 657,
+  "releaseName": "The Home of Football v7.27.4",
+  "releaseNotes": "- Release v7.27.4 - Panoramica: tutte le gare in programma (la finestra sulla prima gara nascondeva il resto) e casa/trasferta delle gare di torneo decisa dal campo (prima: sempre In casa)\n- Panoramica: tutte le gare in programma, e casa/trasferta delle gare di torneo decisa dal campo",
+  "publishedAt": "2026-12-20T16:35:39Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.4/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
