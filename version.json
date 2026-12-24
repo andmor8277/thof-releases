@@ -1,11 +1,11 @@
 {
-  "version": "7.27.5",
-  "tagName": "v7.27.5",
-  "versionCode": 660,
-  "releaseName": "The Home of Football v7.27.5",
-  "releaseNotes": "- Release v7.27.5 - Convocazioni: export PDF e JPEG della singola gara dal pannello della gara (stesso documento del foglio intero, nome file con la data della gara)\n- Sonda UI per l'export della singola gara nel repo (verifica_ui_export_gara.sh) + CHANGELOG\n- Convocazioni: export PDF e JPEG della SINGOLA gara dal pannello della gara",
-  "publishedAt": "2026-12-24T13:22:36Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.5/THOF.apk",
+  "version": "7.27.6",
+  "tagName": "v7.27.6",
+  "versionCode": 663,
+  "releaseName": "The Home of Football v7.27.6",
+  "releaseNotes": "- AGENTS.md: ottimizzazioni del percorso di rilascio (SSH multiplexing + cache Gradle)",
+  "publishedAt": "2026-12-24T13:44:44Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.6/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
