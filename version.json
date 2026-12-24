@@ -1,11 +1,11 @@
 {
-  "version": "7.27.4",
-  "tagName": "v7.27.4",
-  "versionCode": 657,
-  "releaseName": "The Home of Football v7.27.4",
-  "releaseNotes": "- Release v7.27.4 - Panoramica: tutte le gare in programma (la finestra sulla prima gara nascondeva il resto) e casa/trasferta delle gare di torneo decisa dal campo (prima: sempre In casa)\n- Panoramica: tutte le gare in programma, e casa/trasferta delle gare di torneo decisa dal campo",
-  "publishedAt": "2026-12-20T16:35:39Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.4/THOF.apk",
+  "version": "7.27.5",
+  "tagName": "v7.27.5",
+  "versionCode": 660,
+  "releaseName": "The Home of Football v7.27.5",
+  "releaseNotes": "- Release v7.27.5 - Convocazioni: export PDF e JPEG della singola gara dal pannello della gara (stesso documento del foglio intero, nome file con la data della gara)\n- Sonda UI per l'export della singola gara nel repo (verifica_ui_export_gara.sh) + CHANGELOG\n- Convocazioni: export PDF e JPEG della SINGOLA gara dal pannello della gara",
+  "publishedAt": "2026-12-24T13:22:36Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.5/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
