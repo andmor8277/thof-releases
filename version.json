@@ -1,11 +1,11 @@
 {
-  "version": "7.27.6",
-  "tagName": "v7.27.6",
-  "versionCode": 663,
-  "releaseName": "The Home of Football v7.27.6",
-  "releaseNotes": "- AGENTS.md: ottimizzazioni del percorso di rilascio (SSH multiplexing + cache Gradle)",
-  "publishedAt": "2026-12-24T13:44:44Z",
-  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.6/THOF.apk",
+  "version": "7.27.7",
+  "tagName": "v7.27.7",
+  "versionCode": 666,
+  "releaseName": "The Home of Football v7.27.7",
+  "releaseNotes": "- Release v7.27.7 - Fix login app: il filtro App Links intercettava anche l'URL di authorize (l'app si riapriva invece del browser); ora intercetta solo il ritorno di Google\n- Fix login app: il filtro App Links intercettava anche l'URL di authorize\n- AGENTS.md: ottimizzazioni del percorso di rilascio (SSH multiplexing + cache Gradle)",
+  "publishedAt": "2026-12-24T13:49:18Z",
+  "apkDownloadUrl": "https://github.com/andmor8277/thof-releases/releases/download/v7.27.7/THOF.apk",
   "apkSizeMb": "5.6",
   "releasePageUrl": "https://github.com/andmor8277/thof-releases/releases/latest"
 }
